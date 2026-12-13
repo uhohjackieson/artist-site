@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Reveal from "./Reveal";
+import pickPhoto from "../assets/guitarPicks.png";
 
 const PRODUCT = {
   name: "Jaclyn Rose Signature Guitar Picks — 3 Pack",
@@ -91,9 +92,11 @@ export default function ShopPreview() {
         </Reveal>
         <div className="grid lg:grid-cols-2 gap-8 mt-12">
           <div className="rounded-2xl border border-white/10 bg-[#101014] p-8">
-            <div className="aspect-video rounded-xl bg-gradient-to-br from-[#291735] to-[#101014] flex items-center justify-center text-[#d18ce8] text-center px-6">
-              Add your actual guitar pick product photo here
-            </div>
+            <img
+              src={pickPhoto}
+              alt="Jaclyn Rose Signature Guitar Picks — 3 Pack"
+              className="w-full aspect-video object-contain rounded-xl bg-[#0a0a0d]"
+            />
             <h3 className="text-xl font-semibold mt-7">{PRODUCT.name}</h3>
             <p className="text-[#b6b6c2] mt-3">
               Three matching custom-designed signature guitar picks per pack.
